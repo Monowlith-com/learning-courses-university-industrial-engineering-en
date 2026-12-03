@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Exact solution and Euler approximation</title>
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="49" font-family="sans-serif" font-size="29" font-weight="bold" fill="#20252a">Exact solution and Euler approximation</text>
+<path d="M40 75H920" stroke="#b6bdc4"/>
+<line x1="100.0" y1="140" x2="100.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="100.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">0</text>
+<line x1="290.0" y1="140" x2="290.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="290.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">2</text>
+<line x1="480.0" y1="140" x2="480.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="480.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">4</text>
+<line x1="670.0" y1="140" x2="670.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="670.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">6</text>
+<line x1="860.0" y1="140" x2="860.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="860.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">8</text>
+<line x1="100" y1="500.0" x2="860" y2="500.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="506.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">0</text>
+<line x1="100" y1="440.0" x2="860" y2="440.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="446.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">5</text>
+<line x1="100" y1="380.0" x2="860" y2="380.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="386.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">10</text>
+<line x1="100" y1="320.0" x2="860" y2="320.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="326.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">15</text>
+<line x1="100" y1="260.0" x2="860" y2="260.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="266.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">20</text>
+<line x1="100" y1="200.0" x2="860" y2="200.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="206.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">25</text>
+<line x1="100" y1="140.0" x2="860" y2="140.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="146.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">30</text>
+<line x1="100" y1="140" x2="100" y2="500" stroke="#526575" stroke-width="2"/>
+<line x1="100" y1="500" x2="860" y2="500" stroke="#526575" stroke-width="2"/>
+<text x="480" y="568" font-family="sans-serif" font-size="20" text-anchor="middle" fill="#20252a">Time [h]</text>
+<text x="100" y="115" font-family="sans-serif" font-size="20" text-anchor="start" fill="#20252a">kg</text>
+<polyline points="100.00,452.00 104.75,446.07 109.50,440.30 114.25,434.66 119.00,429.16 123.75,423.80 128.50,418.57 133.25,413.47 138.00,408.50 142.75,403.64 147.50,398.91 152.25,394.30 157.00,389.80 161.75,385.41 166.50,381.13 171.25,376.95 176.00,372.88 180.75,368.90 185.50,365.03 190.25,361.25 195.00,357.57 199.75,353.97 204.50,350.47 209.25,347.05 214.00,343.71 218.75,340.46 223.50,337.29 228.25,334.20 233.00,331.18 237.75,328.24 242.50,325.37 247.25,322.57 252.00,319.84 256.75,317.18 261.50,314.58 266.25,312.05 271.00,309.58 275.75,307.17 280.50,304.82 285.25,302.53 290.00,300.29 294.75,298.11 299.50,295.99 304.25,293.91 309.00,291.89 313.75,289.92 318.50,287.99 323.25,286.12 328.00,284.29 332.75,282.50 337.50,280.76 342.25,279.06 347.00,277.41 351.75,275.79 356.50,274.22 361.25,272.68 366.00,271.18 370.75,269.72 375.50,268.30 380.25,266.91 385.00,265.55 389.75,264.23 394.50,262.94 399.25,261.68 404.00,260.46 408.75,259.26 413.50,258.09 418.25,256.95 423.00,255.84 427.75,254.76 432.50,253.71 437.25,252.68 442.00,251.67 446.75,250.69 451.50,249.74 456.25,248.81 461.00,247.90 465.75,247.01 470.50,246.15 475.25,245.30 480.00,244.48 484.75,243.68 489.50,242.90 494.25,242.13 499.00,241.39 503.75,240.66 508.50,239.96 513.25,239.27 518.00,238.59 522.75,237.94 527.50,237.30 532.25,236.67 537.00,236.06 541.75,235.47 546.50,234.89 551.25,234.32 556.00,233.77 560.75,233.23 565.50,232.71 570.25,232.20 575.00,231.70 579.75,231.21 584.50,230.74 589.25,230.28 594.00,229.83 598.75,229.39 603.50,228.96 608.25,228.54 613.00,228.13 617.75,227.73 622.50,227.34 627.25,226.96 632.00,226.59 636.75,226.23 641.50,225.88 646.25,225.54 651.00,225.21 655.75,224.88 660.50,224.56 665.25,224.25 670.00,223.95 674.75,223.65 679.50,223.37 684.25,223.09 689.00,222.81 693.75,222.54 698.50,222.28 703.25,222.03 708.00,221.78 712.75,221.54 717.50,221.31 722.25,221.08 727.00,220.85 731.75,220.63 736.50,220.42 741.25,220.21 746.00,220.01 750.75,219.81 755.50,219.62 760.25,219.43 765.00,219.25 769.75,219.07 774.50,218.89 779.25,218.72 784.00,218.56 788.75,218.40 793.50,218.24 798.25,218.08 803.00,217.93 807.75,217.79 812.50,217.64 817.25,217.50 822.00,217.37 826.75,217.24 831.50,217.11 836.25,216.98 841.00,216.86 845.75,216.74 850.50,216.62 855.25,216.51 860.00,216.40" fill="none" stroke="#245e92" stroke-width="4"/>
+<polyline points="100.00,452.00 195.00,332.00 290.00,272.00 385.00,242.00 480.00,227.00 575.00,219.50 670.00,215.75 765.00,213.88 860.00,212.94" fill="none" stroke="#a43828" stroke-width="4" stroke-dasharray="8 5"/>
+<line x1="100.0" y1="212.0" x2="860.0" y2="212.0" stroke="#888" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="110" y="164" font-family="sans-serif" font-size="20" text-anchor="start" fill="#245e92">Exact</text>
+<text x="260" y="164" font-family="sans-serif" font-size="20" text-anchor="start" fill="#a43828">Euler h = 1 h</text>
+<text x="630" y="164" font-family="sans-serif" font-size="20" text-anchor="start" fill="#20252a">B* = 24 kg</text>
+</svg>

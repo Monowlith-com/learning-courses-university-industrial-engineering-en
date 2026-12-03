@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Cost and emissions</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Cost and emissions</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="145" y1="396.6666666666667" x2="850" y2="396.6666666666667" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="402.6666666666667" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">100</text>
+<line x1="145" y1="290.0" x2="850" y2="290.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="296.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">110</text>
+<line x1="145" y1="183.33333333333331" x2="850" y2="183.33333333333331" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="189.33333333333331" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">120</text>
+<line x1="203.75" y1="130" x2="203.75" y2="450" stroke="#dce1e4" stroke-width="2"/>
+<text x="203.75" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">100</text>
+<line x1="350.625" y1="130" x2="350.625" y2="450" stroke="#dce1e4" stroke-width="2"/>
+<text x="350.625" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">125</text>
+<line x1="497.5" y1="130" x2="497.5" y2="450" stroke="#dce1e4" stroke-width="2"/>
+<text x="497.5" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">150</text>
+<line x1="644.375" y1="130" x2="644.375" y2="450" stroke="#dce1e4" stroke-width="2"/>
+<text x="644.375" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">175</text>
+<line x1="791.25" y1="130" x2="791.25" y2="450" stroke="#dce1e4" stroke-width="2"/>
+<text x="791.25" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">200</text>
+<line x1="145" y1="130" x2="145" y2="450" stroke="#526575" stroke-width="2"/>
+<line x1="145" y1="450" x2="850" y2="450" stroke="#526575" stroke-width="2"/>
+<text x="145" y="108" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Cost (EUR thousands/year)</text>
+<text x="500" y="520" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">t CO2e</text>
+<circle cx="791.25" cy="396.6666666666667" r="8" fill="#426c91"/>
+<text x="806.25" y="381.6666666666667" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A</text>
+<circle cx="438.75" cy="311.3333333333333" r="8" fill="#426c91"/>
+<text x="453.75" y="296.3333333333333" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">B</text>
+<circle cx="203.75" cy="183.33333333333331" r="8" fill="#426c91"/>
+<text x="218.75" y="168.33333333333331" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">C</text>
+<line x1="497.5" y1="130" x2="497.5" y2="450" stroke="#ac6b3c" stroke-width="3"/>
+<text x="480" y="565" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Emissions cap: 150 t (orange)</text>
+</svg>

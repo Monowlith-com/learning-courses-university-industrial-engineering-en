@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Fitted line and residuals</title>
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="49" font-family="sans-serif" font-size="29" font-weight="bold" fill="#20252a">Fitted line and residuals</text>
+<path d="M40 75H920" stroke="#b6bdc4"/>
+<line x1="100.0" y1="140" x2="100.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="100.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">0</text>
+<line x1="290.0" y1="140" x2="290.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="290.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">1</text>
+<line x1="480.0" y1="140" x2="480.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="480.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">2</text>
+<line x1="670.0" y1="140" x2="670.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="670.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">3</text>
+<line x1="860.0" y1="140" x2="860.0" y2="500" stroke="#e1e5e8" stroke-width="2"/>
+<text x="860.0" y="530" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#20252a">4</text>
+<line x1="100" y1="500.0" x2="860" y2="500.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="506.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">10</text>
+<line x1="100" y1="428.0" x2="860" y2="428.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="434.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">12</text>
+<line x1="100" y1="356.0" x2="860" y2="356.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="362.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">14</text>
+<line x1="100" y1="284.0" x2="860" y2="284.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="290.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">16</text>
+<line x1="100" y1="212.0" x2="860" y2="212.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="218.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">18</text>
+<line x1="100" y1="140.0" x2="860" y2="140.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="88" y="146.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#20252a">20</text>
+<line x1="100" y1="140" x2="100" y2="500" stroke="#526575" stroke-width="2"/>
+<line x1="100" y1="500" x2="860" y2="500" stroke="#526575" stroke-width="2"/>
+<text x="480" y="568" font-family="sans-serif" font-size="20" text-anchor="middle" fill="#20252a">h</text>
+<text x="100" y="115" font-family="sans-serif" font-size="20" text-anchor="start" fill="#20252a">EUR</text>
+<polyline points="100.00,488.00 860.00,200.00" fill="none" stroke="#245e92" stroke-width="4"/>
+<line x1="290.0" y1="428.0" x2="290.0" y2="416.0" stroke="#a43828" stroke-width="3"/>
+<circle cx="290.0" cy="428.0" r="6" fill="#a43828"/>
+<line x1="480.0" y1="320.0" x2="480.0" y2="344.0" stroke="#a43828" stroke-width="3"/>
+<circle cx="480.0" cy="320.0" r="6" fill="#a43828"/>
+<line x1="670.0" y1="284.0" x2="670.0" y2="271.9999999999999" stroke="#a43828" stroke-width="3"/>
+<circle cx="670.0" cy="284.0" r="6" fill="#a43828"/>
+<text x="490" y="165" font-family="sans-serif" font-size="22" text-anchor="start" fill="#245e92">y = 31/3 + 2x</text>
+</svg>

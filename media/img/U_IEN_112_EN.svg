@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Material balance per good part</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Material balance per good part</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="145" y1="450.0" x2="850" y2="450.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="456.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="343.33333333333337" x2="850" y2="343.33333333333337" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="349.33333333333337" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">1</text>
+<line x1="145" y1="236.66666666666669" x2="850" y2="236.66666666666669" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="242.66666666666669" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">2</text>
+<line x1="145" y1="130.0" x2="850" y2="130.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="136.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">3</text>
+<line x1="145" y1="130" x2="145" y2="450" stroke="#526575" stroke-width="2"/>
+<line x1="145" y1="450" x2="850" y2="450" stroke="#526575" stroke-width="2"/>
+<text x="145" y="108" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">kg</text>
+<rect x="269.25" y="183.33333333333331" width="104" height="266.6666666666667" fill="#426c91"/>
+<text x="321.25" y="171.33333333333331" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">2.5</text>
+<text x="321.25" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A</text>
+<rect x="621.75" y="225.46666666666667" width="104" height="224.53333333333333" fill="#ac6b3c"/>
+<text x="673.75" y="213.46666666666667" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">2.105</text>
+<text x="673.75" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">B</text>
+<text x="480" y="550" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Good-part mass: 2 kg in both processes</text>
+</svg>

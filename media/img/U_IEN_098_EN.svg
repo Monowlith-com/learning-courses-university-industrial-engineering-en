@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Validation and test errors</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Validation and test errors</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="120" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="461.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="120" y1="372.5" x2="850" y2="372.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="378.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">3</text>
+<line x1="120" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="296.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">6</text>
+<line x1="120" y1="207.5" x2="850" y2="207.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="213.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">9</text>
+<line x1="120" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="131.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">12</text>
+<line x1="120" y1="125" x2="120" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="120" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="105" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="start">Error rate (%)</text>
+<rect x="165" y="207.5" width="90" height="247.5" fill="#426c91"/>
+<text x="210" y="195.5" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">9 %</text>
+<text x="210" y="483" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">A</text>
+<rect x="305" y="262.5" width="90" height="192.5" fill="#42786f"/>
+<text x="350" y="250.5" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">7 %</text>
+<text x="350" y="483" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">B</text>
+<rect x="445" y="235.0" width="90" height="220.0" fill="#426c91"/>
+<text x="490" y="223.0" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">8 %</text>
+<text x="490" y="483" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">C</text>
+<rect x="690" y="207.5" width="90" height="247.5" fill="#ac6b3c"/>
+<text x="735" y="195.5" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">9 %</text>
+<text x="735" y="483" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">B: test</text>
+<line x1="610" y1="125" x2="610" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="350" y="530" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">Model selection: 3 blocks</text>
+<text x="735" y="530" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">Locked test set</text>
+</svg>

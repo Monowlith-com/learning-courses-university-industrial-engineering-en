@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Demand and capacity limits</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Demand and capacity limits</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="150" y1="440.0" x2="850" y2="440.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="446.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="150" y1="362.5" x2="850" y2="362.5" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="368.5" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="150" y1="285.0" x2="850" y2="285.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="291.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">80</text>
+<line x1="150" y1="207.5" x2="850" y2="207.5" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="213.5" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">120</text>
+<line x1="150" y1="130.0" x2="850" y2="130.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="136.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">160</text>
+<line x1="150" y1="130" x2="150" y2="440" stroke="#526575" stroke-width="2"/>
+<line x1="150" y1="440" x2="850" y2="440" stroke="#526575" stroke-width="2"/>
+<text x="150" y="106" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Units/day</text>
+<text x="237.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 1</text>
+<text x="412.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 2</text>
+<text x="587.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 3</text>
+<text x="762.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 4</text>
+<line x1="150" y1="246.25" x2="850" y2="246.25" stroke="#526575" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="865" y="252.25" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">100</text>
+<line x1="150" y1="207.5" x2="850" y2="207.5" stroke="#526575" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="865" y="213.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">120</text>
+<line x1="150" y1="168.75" x2="850" y2="168.75" stroke="#526575" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="865" y="174.75" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">140</text>
+<line x1="237.5" y1="265.625" x2="412.5" y2="207.5" stroke="#426c91" stroke-width="4"/>
+<line x1="412.5" y1="207.5" x2="587.5" y2="226.875" stroke="#426c91" stroke-width="4"/>
+<line x1="587.5" y1="226.875" x2="762.5" y2="285.0" stroke="#426c91" stroke-width="4"/>
+<circle cx="237.5" cy="265.625" r="6" fill="#426c91"/>
+<circle cx="412.5" cy="207.5" r="6" fill="#426c91"/>
+<circle cx="587.5" cy="226.875" r="6" fill="#426c91"/>
+<circle cx="762.5" cy="285.0" r="6" fill="#426c91"/>
+<line x1="237.5" y1="265.625" x2="412.5" y2="168.75" stroke="#ac6b3c" stroke-width="4"/>
+<line x1="412.5" y1="168.75" x2="587.5" y2="188.125" stroke="#ac6b3c" stroke-width="4"/>
+<line x1="587.5" y1="188.125" x2="762.5" y2="285.0" stroke="#ac6b3c" stroke-width="4"/>
+<circle cx="237.5" cy="265.625" r="6" fill="#ac6b3c"/>
+<circle cx="412.5" cy="168.75" r="6" fill="#ac6b3c"/>
+<circle cx="587.5" cy="188.125" r="6" fill="#ac6b3c"/>
+<circle cx="762.5" cy="285.0" r="6" fill="#ac6b3c"/>
+<line x1="170" y1="518" x2="200" y2="518" stroke="#426c91" stroke-width="4"/>
+<text x="209" y="525" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Normal</text>
+<line x1="380" y1="518" x2="410" y2="518" stroke="#ac6b3c" stroke-width="4"/>
+<text x="419" y="525" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Stress</text>
+<text x="480" y="563" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A/B/C capacities: 100/120/140 (dashed)</text>
+</svg>

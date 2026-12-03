@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Feasible technology portfolios</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Feasible technology portfolios</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="120.0" y1="125" x2="120.0" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="120.0" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">0</text>
+<line x1="252.72727272727272" y1="125" x2="252.72727272727272" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="252.72727272727272" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">20</text>
+<line x1="385.45454545454544" y1="125" x2="385.45454545454544" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="385.45454545454544" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">40</text>
+<line x1="518.1818181818181" y1="125" x2="518.1818181818181" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="518.1818181818181" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">60</text>
+<line x1="650.9090909090909" y1="125" x2="650.9090909090909" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="650.9090909090909" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">80</text>
+<line x1="783.6363636363636" y1="125" x2="783.6363636363636" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="783.6363636363636" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">100</text>
+<line x1="120" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="461.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="120" y1="372.5" x2="850" y2="372.5" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="378.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="120" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="296.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="120" y1="207.5" x2="850" y2="207.5" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="213.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">60</text>
+<line x1="120" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="131.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">80</text>
+<line x1="120" y1="125" x2="120" y2="455" stroke="#526575" stroke-width="2"/>
+<line x1="120" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2"/>
+<text x="485" y="522" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">Budget consumption (thousand EUR)</text>
+<text x="120" y="105" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="start">NPV (thousand EUR)</text>
+<line x1="783.6363636363636" y1="125" x2="783.6363636363636" y2="455" stroke="#ac6b3c" stroke-width="3"/>
+<circle cx="120.0" cy="455.0" r="8" fill="#426c91"/>
+<text x="132.0" y="441.0" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="start">Empty</text>
+<circle cx="385.45454545454544" cy="393.125" r="8" fill="#426c91"/>
+<text x="397.45454545454544" y="379.125" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="start">A</text>
+<circle cx="451.8181818181818" cy="290.0" r="8" fill="#426c91"/>
+<text x="463.8181818181818" y="276.0" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="start">C</text>
+<circle cx="717.2727272727274" cy="228.125" r="8" fill="#426c91"/>
+<text x="705.2727272727274" y="214.125" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="end">A+C</text>
+<circle cx="783.6363636363636" cy="166.25" r="8" fill="#42786f"/>
+<text x="771.6363636363636" y="152.25" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="end">A+B</text>
+<text x="480" y="558" font-size="22" font-family="sans-serif" fill="#20252a" text-anchor="middle">Budget 100: A+B maximises NPV (70).</text>
+</svg>

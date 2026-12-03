@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Interaction in the 2² factorial design</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Interaction in the 2² factorial design</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="135" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="461.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="135" y1="400.0" x2="850" y2="400.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="406.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">4</text>
+<line x1="135" y1="345.0" x2="850" y2="345.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="351.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">8</text>
+<line x1="135" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="296.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">12</text>
+<line x1="135" y1="235.0" x2="850" y2="235.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="241.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">16</text>
+<line x1="135" y1="180.0" x2="850" y2="180.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="186.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="135" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="131.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">24</text>
+<line x1="135" y1="125" x2="135" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="135" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="135" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Adhesion strength (MPa)</text>
+<line x1="290" y1="317.5" x2="690" y2="262.5" stroke="#426c91" stroke-width="4" stroke-dasharray=""/>
+<circle cx="290" cy="317.5" r="7" fill="#426c91"/>
+<circle cx="690" cy="262.5" r="7" fill="#426c91"/>
+<text x="265" y="322.5" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">10</text>
+<text x="715" y="267.5" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">14  B−</text>
+<line x1="290" y1="290.0" x2="690" y2="180.0" stroke="#ac6b3c" stroke-width="4" stroke-dasharray=""/>
+<circle cx="290" cy="290.0" r="7" fill="#ac6b3c"/>
+<circle cx="690" cy="180.0" r="7" fill="#ac6b3c"/>
+<text x="265" y="295.0" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">12</text>
+<text x="715" y="185.0" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">20  B+</text>
+<text x="290" y="485" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A−</text>
+<text x="690" y="485" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A+</text>
+<text x="480" y="550" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Temperature level A</text>
+</svg>

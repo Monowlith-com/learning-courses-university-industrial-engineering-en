@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Robust anomaly threshold</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Robust anomaly threshold</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="120" y1="430" x2="850" y2="430" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="120.0" y1="430" x2="120.0" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="120.0" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">0</text>
+<line x1="186.36363636363637" y1="430" x2="186.36363636363637" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="186.36363636363637" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">1</text>
+<line x1="252.72727272727272" y1="430" x2="252.72727272727272" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="252.72727272727272" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">2</text>
+<line x1="319.09090909090907" y1="430" x2="319.09090909090907" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="319.09090909090907" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">3</text>
+<line x1="385.45454545454544" y1="430" x2="385.45454545454544" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="385.45454545454544" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">4</text>
+<line x1="451.8181818181818" y1="430" x2="451.8181818181818" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="451.8181818181818" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">5</text>
+<line x1="518.1818181818181" y1="430" x2="518.1818181818181" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="518.1818181818181" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">6</text>
+<line x1="584.5454545454545" y1="430" x2="584.5454545454545" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="584.5454545454545" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">7</text>
+<line x1="650.9090909090909" y1="430" x2="650.9090909090909" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="650.9090909090909" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">8</text>
+<line x1="717.2727272727274" y1="430" x2="717.2727272727274" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="717.2727272727274" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">9</text>
+<line x1="783.6363636363636" y1="430" x2="783.6363636363636" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="783.6363636363636" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">10</text>
+<line x1="850.0" y1="430" x2="850.0" y2="440" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="850.0" y="465" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">11</text>
+<circle cx="385.45454545454544" cy="285" r="8" fill="#426c91"/>
+<circle cx="451.8181818181818" cy="285" r="8" fill="#426c91"/>
+<circle cx="451.8181818181818" cy="250" r="8" fill="#426c91"/>
+<circle cx="518.1818181818181" cy="285" r="8" fill="#426c91"/>
+<circle cx="584.5454545454545" cy="285" r="8" fill="#426c91"/>
+<circle cx="650.9090909090909" cy="365" r="8" fill="#42786f"/>
+<circle cx="783.6363636363636" cy="365" r="8" fill="#ac6b3c"/>
+<line x1="156.64600000000002" y1="130" x2="156.64600000000002" y2="430" stroke="#ac6b3c" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="746.9903636363637" y1="130" x2="746.9903636363637" y2="430" stroke="#ac6b3c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="168.64600000000002" y="145" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="start">0.55</text>
+<text x="736.9903636363637" y="145" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="end">9.45</text>
+<text x="451.8181818181818" y="210" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">Reference values</text>
+<text x="650.9090909090909" y="342" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">8: no alarm</text>
+<text x="793.6363636363636" y="395" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="middle">10: alarm</text>
+<text x="485" y="515" font-size="21" font-family="sans-serif" fill="#20252a" text-anchor="middle">Vibration (mm/s)</text>
+</svg>

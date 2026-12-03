@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Normal-scenario backlog</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Normal-scenario backlog</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="150" y1="440.0" x2="850" y2="440.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="446.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="150" y1="362.5" x2="850" y2="362.5" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="368.5" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">10</text>
+<line x1="150" y1="285.0" x2="850" y2="285.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="291.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="150" y1="207.5" x2="850" y2="207.5" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="213.5" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">30</text>
+<line x1="150" y1="130.0" x2="850" y2="130.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="135" y="136.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="150" y1="130" x2="150" y2="440" stroke="#526575" stroke-width="2"/>
+<line x1="150" y1="440" x2="850" y2="440" stroke="#526575" stroke-width="2"/>
+<text x="150" y="106" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Units</text>
+<text x="237.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 1</text>
+<text x="412.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 2</text>
+<text x="587.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 3</text>
+<text x="762.5" y="475" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Day 4</text>
+<line x1="237.5" y1="440.0" x2="412.5" y2="285.0" stroke="#426c91" stroke-width="4"/>
+<line x1="412.5" y1="285.0" x2="587.5" y2="207.5" stroke="#426c91" stroke-width="4"/>
+<line x1="587.5" y1="207.5" x2="762.5" y2="362.5" stroke="#426c91" stroke-width="4"/>
+<circle cx="237.5" cy="440.0" r="6" fill="#426c91"/>
+<circle cx="412.5" cy="285.0" r="6" fill="#426c91"/>
+<circle cx="587.5" cy="207.5" r="6" fill="#426c91"/>
+<circle cx="762.5" cy="362.5" r="6" fill="#426c91"/>
+<line x1="237.5" y1="440.0" x2="412.5" y2="440.0" stroke="#42786f" stroke-width="4"/>
+<line x1="412.5" y1="440.0" x2="587.5" y2="440.0" stroke="#42786f" stroke-width="4"/>
+<line x1="587.5" y1="440.0" x2="762.5" y2="440.0" stroke="#42786f" stroke-width="4"/>
+<circle cx="237.5" cy="440.0" r="6" fill="#42786f"/>
+<circle cx="412.5" cy="440.0" r="6" fill="#42786f"/>
+<circle cx="587.5" cy="440.0" r="6" fill="#42786f"/>
+<circle cx="762.5" cy="440.0" r="6" fill="#42786f"/>
+<line x1="150" y1="362.5" x2="850" y2="362.5" stroke="#ac6b3c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="865" y="367.5" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">10</text>
+<line x1="170" y1="523" x2="200" y2="523" stroke="#426c91" stroke-width="4"/>
+<text x="209" y="530" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">A</text>
+<line x1="300" y1="523" x2="330" y2="523" stroke="#42786f" stroke-width="4"/>
+<text x="339" y="530" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">B / C</text>
+<line x1="480" y1="523" x2="510" y2="523" stroke="#ac6b3c" stroke-width="4"/>
+<text x="519" y="530" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Limit</text>
+<text x="480" y="565" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A ends with 10 outstanding units.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Pareto comparison of systems</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Pareto comparison of systems</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="120.0" y1="125" x2="120.0" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="120.0" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">0</text>
+<line x1="241.66666666666666" y1="125" x2="241.66666666666666" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="241.66666666666666" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">20</text>
+<line x1="363.3333333333333" y1="125" x2="363.3333333333333" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="363.3333333333333" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">40</text>
+<line x1="485.0" y1="125" x2="485.0" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="485.0" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">60</text>
+<line x1="606.6666666666666" y1="125" x2="606.6666666666666" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="606.6666666666666" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">80</text>
+<line x1="728.3333333333334" y1="125" x2="728.3333333333334" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="728.3333333333334" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">100</text>
+<line x1="850.0" y1="125" x2="850.0" y2="455" stroke="#e1e5e8" stroke-width="2"/>
+<text x="850.0" y="484" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="middle">120</text>
+<line x1="120" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="461.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="120" y1="389.0" x2="850" y2="389.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="395.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="120" y1="323.0" x2="850" y2="323.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="329.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="120" y1="257.0" x2="850" y2="257.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="263.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">60</text>
+<line x1="120" y1="191.0" x2="850" y2="191.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="197.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">80</text>
+<line x1="120" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2"/>
+<text x="104" y="131.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">100</text>
+<line x1="120" y1="125" x2="120" y2="455" stroke="#526575" stroke-width="2"/>
+<line x1="120" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2"/>
+<text x="485" y="522" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="middle">Electricity (MWh/year) – lower is better</text>
+<text x="120" y="105" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="start">NPV (thousand EUR) – higher is better</text>
+<circle cx="728.3333333333334" cy="191.0" r="8" fill="#426c91"/>
+<text x="742.3333333333334" y="178.0" font-size="24" font-family="sans-serif" fill="#20252a" text-anchor="start">A</text>
+<circle cx="485.0" cy="257.0" r="8" fill="#42786f"/>
+<text x="499.0" y="244.0" font-size="24" font-family="sans-serif" fill="#20252a" text-anchor="start">B</text>
+<circle cx="606.6666666666666" cy="290.0" r="8" fill="#ac6b3c"/>
+<text x="620.6666666666666" y="277.0" font-size="24" font-family="sans-serif" fill="#20252a" text-anchor="start">C</text>
+<line x1="485.0" y1="257.0" x2="606.6666666666666" y2="290.0" stroke="#ac6b3c" stroke-width="2"/>
+<text x="485" y="560" font-size="21" font-family="sans-serif" fill="#20252a" text-anchor="middle">B dominates C; A and B are non-dominated.</text>
+</svg>

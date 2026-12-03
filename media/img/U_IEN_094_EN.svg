@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Decision tree: value of testing</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Decision tree: value of testing</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="245" y1="300" x2="315" y2="190" stroke="#426c91" stroke-width="3"/>
+<line x1="245" y1="300" x2="315" y2="320" stroke="#426c91" stroke-width="3"/>
+<line x1="245" y1="300" x2="315" y2="450" stroke="#426c91" stroke-width="3"/>
+<rect x="45" y="265" width="200" height="70" rx="5" fill="#e1ebf2"/>
+<text x="145.0" y="294" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Decision</text>
+<text x="145.0" y="321" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">max = 28</text>
+<rect x="315" y="155" width="230" height="70" rx="5" fill="#e1ebf2"/>
+<text x="430.0" y="184" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Buy now</text>
+<text x="430.0" y="211" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">EV = 20</text>
+<rect x="315" y="285" width="230" height="70" rx="5" fill="#deeee7"/>
+<text x="430.0" y="314" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Test (cost 8)</text>
+<text x="430.0" y="341" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">EV = 28</text>
+<rect x="315" y="415" width="230" height="70" rx="5" fill="#e1ebf2"/>
+<text x="430.0" y="444" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Do not buy</text>
+<text x="430.0" y="471" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">EV = 0</text>
+<line x1="545" y1="320" x2="635" y2="288" stroke="#42786f" stroke-width="3"/>
+<line x1="545" y1="320" x2="635" y2="395" stroke="#42786f" stroke-width="3"/>
+<rect x="635" y="253" width="260" height="70" rx="5" fill="#deeee7"/>
+<text x="765.0" y="282" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">High: 60%</text>
+<text x="765.0" y="309" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Buy: +60</text>
+<rect x="635" y="360" width="260" height="70" rx="5" fill="#deeee7"/>
+<text x="765.0" y="389" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Low: 40%</text>
+<text x="765.0" y="416" font-size="19" font-family="sans-serif" fill="#20252a" text-anchor="middle">Decline: 0</text>
+<text x="480" y="540" font-size="23" font-family="sans-serif" fill="#20252a" text-anchor="middle">Test: -8 + 0.6 × 60 = 28 (thousand EUR)</text>
+</svg>

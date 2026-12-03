@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Twin validation residuals</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Twin validation residuals</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="422.0" x2="850" y2="422.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="428.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">-2</text>
+<line x1="145" y1="356.0" x2="850" y2="356.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="362.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">-1</text>
+<line x1="145" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="296.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="224.0" x2="850" y2="224.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="230.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">1</text>
+<line x1="145" y1="158.0" x2="850" y2="158.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="164.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">2</text>
+<line x1="145" y1="125" x2="145" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="290.0" x2="850" y2="290.0" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="145" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Residual (K)</text>
+<rect x="190" y="224.0" width="90" height="66.0" fill="#426c91"/>
+<text x="235" y="212.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">1</text>
+<text x="235" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">1</text>
+<rect x="365" y="290.0" width="90" height="66.0" fill="#ac6b3c"/>
+<text x="410" y="380.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">-1</text>
+<text x="410" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">2</text>
+<rect x="540" y="158.0" width="90" height="132.0" fill="#426c91"/>
+<text x="585" y="146.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">2</text>
+<text x="585" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">3</text>
+<rect x="715" y="290.0" width="90" height="132.0" fill="#ac6b3c"/>
+<text x="760" y="446.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">-2</text>
+<text x="760" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">4</text>
+<text x="480" y="550" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">RMSE = 1.581 K; mean = 0 K</text>
+</svg>

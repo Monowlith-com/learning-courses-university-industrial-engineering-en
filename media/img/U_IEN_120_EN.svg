@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>From model to pilot project</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">From model to pilot project</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<rect x="200" y="104" width="560" height="79" fill="#e2edf5"/>
+<text x="480" y="135" font-size="23" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Research question</text>
+<text x="480" y="163" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Boundaries and data</text>
+<line x1="480" y1="183" x2="480" y2="209" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="209" x2="472" y2="200" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="209" x2="488" y2="200" stroke="#526575" stroke-width="3"/>
+<rect x="200" y="222" width="560" height="79" fill="#e5efeb"/>
+<text x="480" y="253" font-size="23" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Model and checks</text>
+<text x="480" y="281" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Balance and test cases</text>
+<line x1="480" y1="301" x2="480" y2="327" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="327" x2="472" y2="318" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="327" x2="488" y2="318" stroke="#526575" stroke-width="3"/>
+<rect x="200" y="340" width="560" height="79" fill="#f4e8dd"/>
+<text x="480" y="371" font-size="23" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Decision</text>
+<text x="480" y="399" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Scenarios and cost</text>
+<line x1="480" y1="419" x2="480" y2="445" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="445" x2="472" y2="436" stroke="#526575" stroke-width="3"/>
+<line x1="480" y1="445" x2="488" y2="436" stroke="#526575" stroke-width="3"/>
+<rect x="200" y="458" width="560" height="79" fill="#e2edf5"/>
+<text x="480" y="489" font-size="23" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Pilot and revision</text>
+<text x="480" y="517" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Measurement and validation</text>
+</svg>

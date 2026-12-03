@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Partition of total variation</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Partition of total variation</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="135" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="461.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="135" y1="372.5" x2="850" y2="372.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="378.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="135" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="296.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="135" y1="207.5" x2="850" y2="207.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="213.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">60</text>
+<line x1="135" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="131.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">80</text>
+<line x1="135" y1="125" x2="135" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="135" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="135" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Sum of squares (MPa²)</text>
+<rect x="183" y="158.0" width="104" height="297.0" fill="#426c91"/>
+<text x="235" y="146.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">72</text>
+<text x="235" y="485" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">A</text>
+<rect x="358" y="323.0" width="104" height="132.0" fill="#426c91"/>
+<text x="410" y="311.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">32</text>
+<text x="410" y="485" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">B</text>
+<rect x="533" y="422.0" width="104" height="33.0" fill="#42786f"/>
+<text x="585" y="410.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">8</text>
+<text x="585" y="485" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">AB</text>
+<rect x="708" y="422.0" width="104" height="33.0" fill="#ac6b3c"/>
+<text x="760" y="410.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">8</text>
+<text x="760" y="485" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Error</text>
+<text x="480" y="550" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Total sum of squares: 120</text>
+</svg>

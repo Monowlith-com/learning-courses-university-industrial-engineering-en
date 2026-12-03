@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Recovery of 1,000 housings</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Recovery of 1,000 housings</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="145" y1="450.0" x2="850" y2="450.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="456.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="404.2857142857143" x2="850" y2="404.2857142857143" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="410.2857142857143" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">100</text>
+<line x1="145" y1="358.57142857142856" x2="850" y2="358.57142857142856" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="364.57142857142856" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">200</text>
+<line x1="145" y1="312.8571428571429" x2="850" y2="312.8571428571429" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="318.8571428571429" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">300</text>
+<line x1="145" y1="267.14285714285717" x2="850" y2="267.14285714285717" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="273.14285714285717" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">400</text>
+<line x1="145" y1="221.42857142857142" x2="850" y2="221.42857142857142" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="227.42857142857142" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">500</text>
+<line x1="145" y1="175.71428571428572" x2="850" y2="175.71428571428572" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="181.71428571428572" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">600</text>
+<line x1="145" y1="130.0" x2="850" y2="130.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="136.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">700</text>
+<line x1="145" y1="130" x2="145" y2="450" stroke="#526575" stroke-width="2"/>
+<line x1="145" y1="450" x2="850" y2="450" stroke="#526575" stroke-width="2"/>
+<text x="145" y="108" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Units</text>
+<rect x="210.5" y="194.0" width="104" height="256.0" fill="#426c91"/>
+<text x="262.5" y="182.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">560</text>
+<text x="262.5" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Refurbished</text>
+<rect x="445.5" y="386.0" width="104" height="64.0" fill="#ac6b3c"/>
+<text x="497.5" y="374.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">140</text>
+<text x="497.5" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Further treatment</text>
+<rect x="680.5" y="312.8571428571429" width="104" height="137.1428571428571" fill="#42786f"/>
+<text x="732.5" y="300.8571428571429" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">300</text>
+<text x="732.5" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Not collected</text>
+<text x="480" y="550" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">560 replace new parts; 440 new parts still required</text>
+</svg>

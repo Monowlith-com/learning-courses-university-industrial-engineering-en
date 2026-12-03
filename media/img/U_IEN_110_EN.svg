@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Payload storage for 30 days</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Payload storage for 30 days</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="461.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="372.5" x2="850" y2="372.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="378.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">30</text>
+<line x1="145" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="296.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">60</text>
+<line x1="145" y1="207.5" x2="850" y2="207.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="213.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">90</text>
+<line x1="145" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="131.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">120</text>
+<line x1="145" y1="125" x2="145" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="145" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">GB</text>
+<rect x="280" y="169.87999999999994" width="140" height="285.12000000000006" fill="#426c91"/>
+<text x="350" y="157.87999999999994" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">103.68</text>
+<text x="350" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Raw data</text>
+<rect x="580" y="426.488" width="140" height="28.512" fill="#42786f"/>
+<text x="650" y="414.488" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">10.368</text>
+<text x="650" y="490" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Aggregates</text>
+<text x="480" y="550" font-size="21" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">90% less payload volume</text>
+</svg>

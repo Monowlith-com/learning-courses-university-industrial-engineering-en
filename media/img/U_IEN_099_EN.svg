@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Classification decision costs</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="sans-serif" fill="#20252a" text-anchor="middle">Classification decision costs</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="120" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="461.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="120" y1="372.5" x2="850" y2="372.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="378.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">300</text>
+<line x1="120" y1="290.0" x2="850" y2="290.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="296.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">600</text>
+<line x1="120" y1="207.5" x2="850" y2="207.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="213.5" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">900</text>
+<line x1="120" y1="125.0" x2="850" y2="125.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="104" y="131.0" font-size="17" font-family="sans-serif" fill="#20252a" text-anchor="end">1200</text>
+<line x1="120" y1="125" x2="120" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="120" y1="455" x2="850" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="120" y="105" font-size="18" font-family="sans-serif" fill="#20252a" text-anchor="start">Cost (EUR)</text>
+<rect x="265" y="427.5" width="150" height="27.5" fill="#ac6b3c"/>
+<rect x="265" y="152.5" width="150" height="275.0" fill="#426c91"/>
+<text x="340" y="139.5" font-size="22" font-family="sans-serif" fill="#20252a" text-anchor="middle">1100</text>
+<text x="340" y="483" font-size="23" font-family="sans-serif" fill="#20252a" text-anchor="middle">A</text>
+<rect x="565" y="358.75" width="150" height="96.25" fill="#ac6b3c"/>
+<rect x="565" y="248.75" width="150" height="110.0" fill="#426c91"/>
+<text x="640" y="235.75" font-size="22" font-family="sans-serif" fill="#20252a" text-anchor="middle">750</text>
+<text x="640" y="483" font-size="23" font-family="sans-serif" fill="#20252a" text-anchor="middle">B</text>
+<rect x="165" y="530" width="24" height="20" fill="#ac6b3c"/>
+<text x="200" y="547" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="start">False alarm</text>
+<rect x="485" y="530" width="24" height="20" fill="#426c91"/>
+<text x="520" y="547" font-size="20" font-family="sans-serif" fill="#20252a" text-anchor="start">Missed defect</text>
+</svg>

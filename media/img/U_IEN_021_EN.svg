@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Resource balances</title>
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="49" font-family="sans-serif" font-size="29" font-weight="bold" fill="#20252a">Resource balances</text>
+<path d="M40 75H920" stroke="#b6bdc4"/>
+<text x="80" y="165" font-family="sans-serif" font-size="21" text-anchor="start" fill="#20252a">Machine 1 [h]</text>
+<rect x="80" y="180" width="360.0" height="54" fill="#245e92"/><rect x="440.0" y="180" width="140.0" height="54" fill="#ce7b32"/>
+<text x="260.0" y="215" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#fff">72</text>
+<text x="510.0" y="215" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#20252a">28</text>
+<text x="600.0" y="215" font-family="sans-serif" font-size="21" text-anchor="start" fill="#20252a">100 h</text>
+<text x="80" y="325" font-family="sans-serif" font-size="21" text-anchor="start" fill="#20252a">Machine 2 [h]</text>
+<rect x="80" y="340" width="180.0" height="54" fill="#245e92"/><rect x="260.0" y="340" width="420.0" height="54" fill="#ce7b32"/>
+<text x="170.0" y="375" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#fff">36</text>
+<text x="470.0" y="375" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#20252a">84</text>
+<text x="700.0" y="375" font-family="sans-serif" font-size="21" text-anchor="start" fill="#20252a">120 h</text>
+<text x="80" y="490" font-family="sans-serif" font-size="24" text-anchor="start" fill="#245e92">A: 36 units</text>
+<text x="480" y="490" font-family="sans-serif" font-size="24" text-anchor="start" fill="#a45717">B: 28 units</text>
+</svg>

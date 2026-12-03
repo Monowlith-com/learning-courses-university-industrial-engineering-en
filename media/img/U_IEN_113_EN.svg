@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Energy allocation by tariff</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Energy allocation by tariff</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2"/>
+<line x1="145" y1="450.0" x2="850" y2="450.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="456.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="386.0" x2="850" y2="386.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="392.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">20</text>
+<line x1="145" y1="322.0" x2="850" y2="322.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="328.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">40</text>
+<line x1="145" y1="258.0" x2="850" y2="258.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="264.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">60</text>
+<line x1="145" y1="194.0" x2="850" y2="194.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="200.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">80</text>
+<line x1="145" y1="130.0" x2="850" y2="130.0" stroke="#dce1e4" stroke-width="2"/>
+<text x="130" y="136.0" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">100</text>
+<line x1="145" y1="130" x2="145" y2="450" stroke="#526575" stroke-width="2"/>
+<line x1="145" y1="450" x2="850" y2="450" stroke="#526575" stroke-width="2"/>
+<text x="145" y="108" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">kWh</text>
+<rect x="181.125" y="258.0" width="104" height="192.0" fill="#426c91"/>
+<text x="233.125" y="246.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">60</text>
+<text x="233.125" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Equal / high</text>
+<rect x="357.375" y="258.0" width="104" height="192.0" fill="#ac6b3c"/>
+<text x="409.375" y="246.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">60</text>
+<text x="409.375" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Equal / low</text>
+<rect x="533.625" y="322.0" width="104" height="128.0" fill="#42786f"/>
+<text x="585.625" y="310.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">40</text>
+<text x="585.625" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Opt. / high</text>
+<rect x="709.875" y="194.0" width="104" height="256.0" fill="#426c91"/>
+<text x="761.875" y="182.0" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">80</text>
+<text x="761.875" y="485" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Opt. / low</text>
+<text x="480" y="550" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Both plans: 120 kWh; cost EUR 25.20 and 21.60</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>State and observer estimate</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">State and observer estimate</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="461.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="381.6666666666667" x2="850" y2="381.6666666666667" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="387.6666666666667" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">1</text>
+<line x1="145" y1="308.33333333333337" x2="850" y2="308.33333333333337" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="314.33333333333337" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">2</text>
+<line x1="145" y1="235.0" x2="850" y2="235.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="241.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">3</text>
+<line x1="145" y1="161.66666666666669" x2="850" y2="161.66666666666669" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="167.66666666666669" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">4</text>
+<line x1="145" y1="125" x2="145" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="145" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Deviation (K)</text>
+<line x1="145" y1="161.66666666666669" x2="285" y2="249.66666666666666" stroke="#426c91" stroke-width="3" stroke-dasharray=""/>
+<line x1="285" y1="249.66666666666666" x2="425" y2="334.73333333333335" stroke="#426c91" stroke-width="3" stroke-dasharray=""/>
+<line x1="425" y1="334.73333333333335" x2="565" y2="389.5866666666667" stroke="#426c91" stroke-width="3" stroke-dasharray=""/>
+<line x1="565" y1="389.5866666666667" x2="705" y2="420.70933333333335" stroke="#426c91" stroke-width="3" stroke-dasharray=""/>
+<line x1="705" y1="420.70933333333335" x2="845" y2="437.37946666666664" stroke="#426c91" stroke-width="3" stroke-dasharray=""/>
+<circle cx="145" cy="161.66666666666669" r="6" fill="#426c91"/>
+<circle cx="285" cy="249.66666666666666" r="6" fill="#426c91"/>
+<circle cx="425" cy="334.73333333333335" r="6" fill="#426c91"/>
+<circle cx="565" cy="389.5866666666667" r="6" fill="#426c91"/>
+<circle cx="705" cy="420.70933333333335" r="6" fill="#426c91"/>
+<circle cx="845" cy="437.37946666666664" r="6" fill="#426c91"/>
+<line x1="145" y1="308.33333333333337" x2="285" y2="293.66666666666663" stroke="#ac6b3c" stroke-width="3" stroke-dasharray=""/>
+<line x1="285" y1="293.66666666666663" x2="425" y2="347.93333333333334" stroke="#ac6b3c" stroke-width="3" stroke-dasharray=""/>
+<line x1="425" y1="347.93333333333334" x2="565" y2="393.5466666666667" stroke="#ac6b3c" stroke-width="3" stroke-dasharray=""/>
+<line x1="565" y1="393.5466666666667" x2="705" y2="421.89733333333334" stroke="#ac6b3c" stroke-width="3" stroke-dasharray=""/>
+<line x1="705" y1="421.89733333333334" x2="845" y2="437.73586666666665" stroke="#ac6b3c" stroke-width="3" stroke-dasharray=""/>
+<circle cx="145" cy="308.33333333333337" r="6" fill="#ac6b3c"/>
+<circle cx="285" cy="293.66666666666663" r="6" fill="#ac6b3c"/>
+<circle cx="425" cy="347.93333333333334" r="6" fill="#ac6b3c"/>
+<circle cx="565" cy="393.5466666666667" r="6" fill="#ac6b3c"/>
+<circle cx="705" cy="421.89733333333334" r="6" fill="#ac6b3c"/>
+<circle cx="845" cy="437.73586666666665" r="6" fill="#ac6b3c"/>
+<text x="145" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">0</text>
+<text x="285" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">1</text>
+<text x="425" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">2</text>
+<text x="565" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">3</text>
+<text x="705" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">4</text>
+<text x="845" y="486" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">5</text>
+<line x1="240" y1="540" x2="285" y2="540" stroke="#426c91" stroke-width="4" stroke-dasharray=""/>
+<text x="300" y="546" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">State</text>
+<line x1="545" y1="540" x2="590" y2="540" stroke="#ac6b3c" stroke-width="4" stroke-dasharray=""/>
+<text x="605" y="546" font-size="20" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Estimate</text>
+</svg>

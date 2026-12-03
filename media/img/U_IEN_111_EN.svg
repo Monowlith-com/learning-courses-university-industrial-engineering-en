@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Expected annual total cost</title><rect width="960" height="600" fill="white"/>
+<text x="480" y="48" font-size="28" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Expected annual total cost</text>
+<line x1="40" y1="75" x2="920" y2="75" stroke="#ccd3d8" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="461.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">0</text>
+<line x1="145" y1="386.25" x2="850" y2="386.25" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="392.25" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">5000</text>
+<line x1="145" y1="317.5" x2="850" y2="317.5" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="323.5" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">10000</text>
+<line x1="145" y1="248.75" x2="850" y2="248.75" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="254.75" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">15000</text>
+<line x1="145" y1="180.0" x2="850" y2="180.0" stroke="#e1e5e8" stroke-width="2" stroke-dasharray=""/>
+<text x="130" y="186.0" font-size="17" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="end">20000</text>
+<line x1="145" y1="125" x2="145" y2="455" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<line x1="145" y1="455.0" x2="850" y2="455.0" stroke="#526575" stroke-width="2" stroke-dasharray=""/>
+<text x="145" y="105" font-size="18" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">EUR</text>
+<rect x="285" y="180.0" width="130" height="275.0" fill="#426c91"/>
+<text x="350" y="168.0" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">20000</text>
+<text x="350" y="487" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">Without control</text>
+<rect x="585" y="389.0" width="130" height="66.0" fill="#426c91"/>
+<rect x="585" y="265.25" width="130" height="123.75" fill="#ac6b3c"/>
+<text x="650" y="253.25" font-size="22" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">13800</text>
+<text x="650" y="487" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="middle">With control</text>
+<rect x="170" y="530" width="22" height="22" fill="#426c91"/>
+<text x="205" y="548" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Expected loss</text>
+<rect x="535" y="530" width="22" height="22" fill="#ac6b3c"/>
+<text x="570" y="548" font-size="19" font-family="DejaVu Sans,sans-serif" fill="#20252a" text-anchor="start">Control cost</text>
+</svg>
